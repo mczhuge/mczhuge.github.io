@@ -17,7 +17,7 @@
 - Research Profile: 20+ top-tier publications and 10,000+ citations (~70% from first-author papers)
 - Oral Presentations: Six papers accepted as oral presentations at ICLR and ICML
 - Recognition: WAIC 2026 YunFan Rising Star Award; NeurIPS Ro-FoMo Workshop Best Paper Award; EMNLP 2025 Outstanding Paper Nomination
-- Academic Service: Area Chair for CVPR 2027, COLM 2026, and ACM CAIS 2026; lead organizer of the ICLR 2026 Workshop on AI with Recursive Self-Improvement; Chair of the BAAI 2026 AI with RSI Forum
+- Academic Service: Mingchen Zhuge has accepted an invitation to serve as an Area Chair for ICCV 2027. His other Area Chair appointments include CVPR 2027, COLM 2026, and ACM CAIS 2026. He led the ICLR 2026 Workshop on AI with Recursive Self-Improvement and chaired the BAAI 2026 AI with RSI Forum
 
 ## Research Areas
 - Coding agents and code generation: MetaGPT, OpenHands
@@ -85,4 +85,4 @@ These files contain citation metadata. Follow the paper links on the homepage fo
 - The homepage profile, project links, and agent summary are available in HTML. This plain-text file can be read directly without hovering over or activating the paper animation.
 - Links in the BibTeX section are citation records, not full-text paper mirrors.
 
-Last updated: 2026-10-20
+Last updated: 2026-12-29
